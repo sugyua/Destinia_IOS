@@ -41,3 +41,10 @@ e copia os assets do APK já extraído no repositório de origem.
   antigos. Não desinstale sem backup.
 - O IPA inclui código e recursos originais da GAMEVIL/Everple: uso
   pessoal apenas, sem distribuição pública.
+
+## Terceiros e licença
+
+O que é código próprio, o que só entra no build (engine/assets da
+GAMEVIL/Everple, Unicorn.js GPL-2.0) e a situação da licença estão em
+[THIRD_PARTY.md](THIRD_PARTY.md). Sem arquivo de licença: todos os
+direitos reservados sobre o código próprio.
