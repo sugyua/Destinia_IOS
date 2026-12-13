@@ -8,3 +8,15 @@ artifacts/
 upstream/
 *.ipa
 *.xcarchive
+
+# IOS-4: assinatura/segredos nunca versionados (preventivo)
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.keychain
+*.pem
+*.key
+.env
+.env.*
+!.env.example
